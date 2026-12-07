@@ -19,13 +19,13 @@ The following requirements are needed by this module:
 
 - <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) (>= 1.9)
 
-- <a name="requirement_azurerm"></a> [azurerm](#requirement\_azurerm) (>=4.17.0)
+- <a name="requirement_azurerm"></a> [azurerm](#requirement\_azurerm) (5.7.0)
 
 ## Providers
 
 The following providers are used by this module:
 
-- <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm) (>=4.17.0)
+- <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm) (5.7.0)
 
 ## Required Inputs
 
@@ -125,7 +125,7 @@ Default: `{}`
 
 Description: Map of tags to be assigned to the resource group.
 
-Type: `object({})`
+Type: `map(string)`
 
 Default: `{}`
 
@@ -145,8 +145,8 @@ Description: The created resource group object.
 
 The following resources are used by this module:
 
-- [azurerm_consumption_budget_resource_group.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/consumption_budget_resource_group) (resource)
-- [azurerm_resource_group.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/resource_group) (resource)
+- [azurerm_consumption_budget_resource_group.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/consumption_budget_resource_group) (resource)
+- [azurerm_resource_group.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/resource_group) (resource)
 
 ## Usage
 
